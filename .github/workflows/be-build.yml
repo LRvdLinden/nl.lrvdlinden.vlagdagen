@@ -1,0 +1,49 @@
+name: Vlagdagen BE — build, tests en Xcode-project
+
+on:
+  push:
+    branches: [main]
+    paths: ["BE/**", ".github/workflows/be-build.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-15
+    defaults:
+      run:
+        working-directory: BE
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install xcodegen
+      - name: Strings en Xcode-project genereren
+        run: |
+          python3 Localization/strings.py
+          xcodegen generate
+      - name: Build en test
+        run: |
+          set -o pipefail
+          UDID=$(xcrun simctl list devices available -j | python3 -c '
+          import json,sys,re
+          d=json.load(sys.stdin)["devices"]
+          c=[(rt,x) for rt,xs in d.items() if "iOS" in rt for x in xs if x["name"].startswith("iPhone")]
+          c.sort(key=lambda t:[int(n) for n in re.findall(r"\d+",t[0])],reverse=True)
+          print(c[0][1]["udid"])')
+          echo "::notice::Simulator $UDID"
+          xcodebuild test -project VlagdagenBE.xcodeproj -scheme VlagdagenBE \
+            -destination "id=$UDID" CODE_SIGNING_ALLOWED=NO 2>&1 | tee /tmp/xcb.log | tail -n 80
+      - name: Fouten als annotaties
+        if: failure()
+        run: |
+          grep -E "error:|failed|XCTAssert" /tmp/xcb.log | head -n 40 | while IFS= read -r line; do echo "::error::$line"; done
+      - name: Xcode-project in de repo zetten
+        if: github.event_name == 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f VlagdagenBE.xcodeproj VlagdagenBE/Info.plist VlagdagenBEWidget/Info.plist Shared/Localizable.xcstrings VlagdagenBE/Resources/InfoPlist.xcstrings
+          git diff --cached --quiet && exit 0
+          git commit -m "BE: Xcode-project gegenereerd met XcodeGen"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
