@@ -1,4 +1,4 @@
-# App Store-teksten: Vlagdagen 2.0.1 (Nederlands)
+# App Store-teksten: Vlagdagen 2.0.2 (Nederlands)
 
 Kopieer per veld naar App Store Connect. Tussen haakjes staat de limiet en de huidige lengte.
 
@@ -24,7 +24,15 @@ Nieuw: Vlagdagen 2.0! Een ochtendmelding op elke vlagdag, een aftelklok, widgets
 vlag,vlaggen,koningsdag,wimpel,halfstok,dodenherdenking,bevrijdingsdag,vlaginstructie,veteranendag
 ```
 
-## Wat is er nieuw in deze versie (2.0.1)
+## Wat is er nieuw in deze versie (2.0.2)
+```
+Bedankt voor het gebruiken van Vlagdagen!
+
+• Nieuw in Instellingen: schrijf direct een beoordeling in de App Store.
+• Kleine verbeteringen.
+```
+
+## Wat is er nieuw in versie 2.0.1
 ```
 Bedankt voor het gebruiken van Vlagdagen!
 

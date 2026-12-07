@@ -2,6 +2,14 @@
 
 Alle noemenswaardige wijzigingen in de Vlagdagen-app.
 
+## [2.0.2] (build 7), december 2026
+
+### Nieuw
+- **Schrijf een beoordeling**: in Instellingen, onder *Over*, een link om direct een beoordeling in de App Store te schrijven.
+
+### Gewijzigd
+- **Meer apps van de ontwikkelaar**: de tekst *lrvdlinden.app* onder de knop *Bekijk* is weggehaald; alleen de knop staat er nog.
+
 ## [2.0.1] (build 6), november 2026
 
 ### Nieuw

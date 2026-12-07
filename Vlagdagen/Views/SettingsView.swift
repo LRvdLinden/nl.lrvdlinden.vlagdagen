@@ -149,6 +149,9 @@ struct SettingsView: View {
             Link(destination: URL(string: "https://vlagdagen.nl")!) {
                 Label("vlagdagen.nl", systemImage: "safari.fill")
             }
+            Link(destination: URL(string: "https://apps.apple.com/nl/app/id6739980379?action=write-review")!) {
+                Label("Schrijf een beoordeling", systemImage: "star.bubble")
+            }
             ShareLink(item: URL(string: "https://vlagdagen.nl")!,
                       message: Text("Mag de vlag vandaag uit? Met de Vlagdagen-app weet je het altijd.")) {
                 Label("Deel de app", systemImage: "square.and.arrow.up")
