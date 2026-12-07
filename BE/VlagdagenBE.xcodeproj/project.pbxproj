@@ -1,0 +1,695 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		078EC5B1F4A39AE3BABD1145 /* VlagdagenBEApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C7BADDFC1FBF07CDD2CB93B /* VlagdagenBEApp.swift */; };
+		0FE6555D21CDDAA3949530B3 /* VlagdagenBEWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 3FBD78D6F0C4F6F5ECBD658C /* VlagdagenBEWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		247A6FF833F77D3B70D911E7 /* MoreAppsCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A2E9794C46C1282521F94CB /* MoreAppsCard.swift */; };
+		28233166E111E70F292A4E6D /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 1C67FEE225C9D6247A0E9599 /* Localizable.xcstrings */; };
+		2A1F3C3381D50B35E7534298 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EB61E34C5DDBA7DAF3B6B3F /* SettingsView.swift */; };
+		43732784A2674F4AE6EFE3E9 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 2A65F1B69C5458EF5DB2A544 /* InfoPlist.xcstrings */; };
+		4A794B0719C4B17A5F79C4D1 /* DemoMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EAFE576DDD298C28B28B808 /* DemoMode.swift */; };
+		4E4EE110935B470558D7FC65 /* FlagCalendarBETests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F3F411B5E778620B8F01453 /* FlagCalendarBETests.swift */; };
+		58E3BFEC43B0285DEFAF87C3 /* Lang.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67E3130E31AEF76C20AC168D /* Lang.swift */; };
+		597055DD4B244BF6F83B9469 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 1C67FEE225C9D6247A0E9599 /* Localizable.xcstrings */; };
+		5C17A8E66AED64BDDCE44D0F /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5CDAA2F0A66D71E327DE8A4 /* Theme.swift */; };
+		6A546CC8C73D53E3AF4D129B /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E7E45E1BA08CF3F42C1A1FA /* AppSettings.swift */; };
+		6B7A4CE8C8086BD8D4B92296 /* WeatherAdvice.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5E4F282896842933732DB0F /* WeatherAdvice.swift */; };
+		88CE34A3E15D08F058832D0C /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F728FCFF1FD20E211624F /* RootView.swift */; };
+		97EA107C9F552E8C42E1D23C /* VlagdagenBEWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81919C23123C01D563B4A142 /* VlagdagenBEWidget.swift */; };
+		99A3FC50CADB76DDC68EB592 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = D384EF2CE91A49B37985DD45 /* PrivacyInfo.xcprivacy */; };
+		9A4EAEFE0273972B9B66D4BA /* FlagDays.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4811D0298B593F691569265 /* FlagDays.swift */; };
+		A41085425436E0FCC8746D2D /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5CDAA2F0A66D71E327DE8A4 /* Theme.swift */; };
+		B12B38E5B1B87E5AC6B5810C /* ReviewPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33A9BF8A6C908045B69C4920 /* ReviewPrompt.swift */; };
+		B134DBA21560A70155E003C3 /* Lang.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67E3130E31AEF76C20AC168D /* Lang.swift */; };
+		B5ADD4486F955BEDF3560D4F /* AgendaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7733C0BAA4B514F3D872C565 /* AgendaView.swift */; };
+		C50EAD4D68BC0E96E14D2B8E /* NotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = A81A837B777D9CEAF708A02A /* NotificationScheduler.swift */; };
+		C95770704B02FC9530EA60E9 /* FlagDays.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4811D0298B593F691569265 /* FlagDays.swift */; };
+		D051E62BA9ADC75F97E33D2A /* AppInfoFooter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 981FEBFB87AB870DFEB6F4EF /* AppInfoFooter.swift */; };
+		D47BFFF2A98443B793A80475 /* GuideFAQView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CE556C8E9BE1A0BD6EE029 /* GuideFAQView.swift */; };
+		D8A45DE5680E284799AFCF60 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 77E21396ED71253F4BEB9D7C /* Assets.xcassets */; };
+		E7E0599F75202AB7B9CB6540 /* CalendarExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75DBE6314DBD5A86C4D1A827 /* CalendarExporter.swift */; };
+		F50CF839FB50BF8E19D1791E /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD06790B92BC4B280A466949 /* TodayView.swift */; };
+		FC5A5AC8CE1F9E20E5A3D893 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 51203EDA69BFE5BB04038847 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0A75CAD2557E959887524CC0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7D3ADBA9E2F51B40D982E0EF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C6F39A11B7C23A03C3CB533F;
+			remoteInfo = VlagdagenBEWidget;
+		};
+		FFF3A9B415A6DB6997F325E2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7D3ADBA9E2F51B40D982E0EF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7DC6C45109B6D853A0854C85;
+			remoteInfo = VlagdagenBE;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		81D9824D8D3678DD61AB851A /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				0FE6555D21CDDAA3949530B3 /* VlagdagenBEWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1C67FEE225C9D6247A0E9599 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		1C7BADDFC1FBF07CDD2CB93B /* VlagdagenBEApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VlagdagenBEApp.swift; sourceTree = "<group>"; };
+		2A65F1B69C5458EF5DB2A544 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		33A9BF8A6C908045B69C4920 /* ReviewPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewPrompt.swift; sourceTree = "<group>"; };
+		3FBD78D6F0C4F6F5ECBD658C /* VlagdagenBEWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = VlagdagenBEWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		51203EDA69BFE5BB04038847 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		64591773D24921743EF5F605 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		67E3130E31AEF76C20AC168D /* Lang.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lang.swift; sourceTree = "<group>"; };
+		6EAFE576DDD298C28B28B808 /* DemoMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoMode.swift; sourceTree = "<group>"; };
+		6EB61E34C5DDBA7DAF3B6B3F /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		6F3F411B5E778620B8F01453 /* FlagCalendarBETests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlagCalendarBETests.swift; sourceTree = "<group>"; };
+		6FC7AD291FED8E9FE34CC698 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		74CE556C8E9BE1A0BD6EE029 /* GuideFAQView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideFAQView.swift; sourceTree = "<group>"; };
+		75DBE6314DBD5A86C4D1A827 /* CalendarExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarExporter.swift; sourceTree = "<group>"; };
+		7733C0BAA4B514F3D872C565 /* AgendaView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgendaView.swift; sourceTree = "<group>"; };
+		77E21396ED71253F4BEB9D7C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7D4AADDC9DC840E95B0B3BAA /* VlagdagenBETests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = VlagdagenBETests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		81919C23123C01D563B4A142 /* VlagdagenBEWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VlagdagenBEWidget.swift; sourceTree = "<group>"; };
+		8A2E9794C46C1282521F94CB /* MoreAppsCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreAppsCard.swift; sourceTree = "<group>"; };
+		981FEBFB87AB870DFEB6F4EF /* AppInfoFooter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppInfoFooter.swift; sourceTree = "<group>"; };
+		9E7E45E1BA08CF3F42C1A1FA /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		A5E4F282896842933732DB0F /* WeatherAdvice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherAdvice.swift; sourceTree = "<group>"; };
+		A73038FB71C85CD1F68B0ECB /* VlagdagenBEWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = VlagdagenBEWidget.entitlements; sourceTree = "<group>"; };
+		A81A837B777D9CEAF708A02A /* NotificationScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationScheduler.swift; sourceTree = "<group>"; };
+		BB6F728FCFF1FD20E211624F /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		C4811D0298B593F691569265 /* FlagDays.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlagDays.swift; sourceTree = "<group>"; };
+		CCD2DD5F7C7046760325B803 /* VlagdagenBE.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = VlagdagenBE.entitlements; sourceTree = "<group>"; };
+		CD06790B92BC4B280A466949 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		D384EF2CE91A49B37985DD45 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		D5CDAA2F0A66D71E327DE8A4 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		ED7A787F9F5A16BBA44AB545 /* VlagdagenBE.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = VlagdagenBE.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2CE87C5A5F74655F72E98819 = {
+			isa = PBXGroup;
+			children = (
+				5D6B763C20932F189D85E1C7 /* Shared */,
+				5698D3264F215308115243FB /* VlagdagenBE */,
+				6E8B6B52125DD0D6D6B092BE /* VlagdagenBETests */,
+				808A2BC98E2F5E2E0D62C95F /* VlagdagenBEWidget */,
+				9E6A89567810E8954BE17404 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		42BA32F584C187A73D481106 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7733C0BAA4B514F3D872C565 /* AgendaView.swift */,
+				981FEBFB87AB870DFEB6F4EF /* AppInfoFooter.swift */,
+				74CE556C8E9BE1A0BD6EE029 /* GuideFAQView.swift */,
+				8A2E9794C46C1282521F94CB /* MoreAppsCard.swift */,
+				BB6F728FCFF1FD20E211624F /* RootView.swift */,
+				6EB61E34C5DDBA7DAF3B6B3F /* SettingsView.swift */,
+				CD06790B92BC4B280A466949 /* TodayView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		55B101808EA0B08E41C60AC3 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				77E21396ED71253F4BEB9D7C /* Assets.xcassets */,
+				2A65F1B69C5458EF5DB2A544 /* InfoPlist.xcstrings */,
+				D384EF2CE91A49B37985DD45 /* PrivacyInfo.xcprivacy */,
+				CCD2DD5F7C7046760325B803 /* VlagdagenBE.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		5698D3264F215308115243FB /* VlagdagenBE */ = {
+			isa = PBXGroup;
+			children = (
+				6FC7AD291FED8E9FE34CC698 /* Info.plist */,
+				80C8CE2946DF35BA57A33FA0 /* App */,
+				55B101808EA0B08E41C60AC3 /* Resources */,
+				9DFB136B4DBDCC52BC666561 /* Services */,
+				42BA32F584C187A73D481106 /* Views */,
+			);
+			path = VlagdagenBE;
+			sourceTree = "<group>";
+		};
+		5D6B763C20932F189D85E1C7 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				C4811D0298B593F691569265 /* FlagDays.swift */,
+				67E3130E31AEF76C20AC168D /* Lang.swift */,
+				1C67FEE225C9D6247A0E9599 /* Localizable.xcstrings */,
+				D5CDAA2F0A66D71E327DE8A4 /* Theme.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		6E8B6B52125DD0D6D6B092BE /* VlagdagenBETests */ = {
+			isa = PBXGroup;
+			children = (
+				6F3F411B5E778620B8F01453 /* FlagCalendarBETests.swift */,
+			);
+			path = VlagdagenBETests;
+			sourceTree = "<group>";
+		};
+		808A2BC98E2F5E2E0D62C95F /* VlagdagenBEWidget */ = {
+			isa = PBXGroup;
+			children = (
+				64591773D24921743EF5F605 /* Info.plist */,
+				51203EDA69BFE5BB04038847 /* PrivacyInfo.xcprivacy */,
+				A73038FB71C85CD1F68B0ECB /* VlagdagenBEWidget.entitlements */,
+				81919C23123C01D563B4A142 /* VlagdagenBEWidget.swift */,
+			);
+			path = VlagdagenBEWidget;
+			sourceTree = "<group>";
+		};
+		80C8CE2946DF35BA57A33FA0 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				1C7BADDFC1FBF07CDD2CB93B /* VlagdagenBEApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9DFB136B4DBDCC52BC666561 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				9E7E45E1BA08CF3F42C1A1FA /* AppSettings.swift */,
+				75DBE6314DBD5A86C4D1A827 /* CalendarExporter.swift */,
+				6EAFE576DDD298C28B28B808 /* DemoMode.swift */,
+				A81A837B777D9CEAF708A02A /* NotificationScheduler.swift */,
+				33A9BF8A6C908045B69C4920 /* ReviewPrompt.swift */,
+				A5E4F282896842933732DB0F /* WeatherAdvice.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		9E6A89567810E8954BE17404 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ED7A787F9F5A16BBA44AB545 /* VlagdagenBE.app */,
+				7D4AADDC9DC840E95B0B3BAA /* VlagdagenBETests.xctest */,
+				3FBD78D6F0C4F6F5ECBD658C /* VlagdagenBEWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7DC6C45109B6D853A0854C85 /* VlagdagenBE */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9EEDA3E4E00B79A3855913EB /* Build configuration list for PBXNativeTarget "VlagdagenBE" */;
+			buildPhases = (
+				10E6C29F025605E1D681B377 /* Sources */,
+				DF0E35ECED4D34C0D9F6081B /* Resources */,
+				81D9824D8D3678DD61AB851A /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E7020B25EAE1C6441A6C6685 /* PBXTargetDependency */,
+			);
+			name = VlagdagenBE;
+			packageProductDependencies = (
+			);
+			productName = VlagdagenBE;
+			productReference = ED7A787F9F5A16BBA44AB545 /* VlagdagenBE.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C6F39A11B7C23A03C3CB533F /* VlagdagenBEWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DA2D24B0A9316A156BD8F352 /* Build configuration list for PBXNativeTarget "VlagdagenBEWidget" */;
+			buildPhases = (
+				FACE34751EC22B37AF619F25 /* Sources */,
+				347925D31081AF9629776D5E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VlagdagenBEWidget;
+			packageProductDependencies = (
+			);
+			productName = VlagdagenBEWidget;
+			productReference = 3FBD78D6F0C4F6F5ECBD658C /* VlagdagenBEWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		FDB224E79E0F58C283D1FD6F /* VlagdagenBETests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 05B9C393EE332C5C02C1EE54 /* Build configuration list for PBXNativeTarget "VlagdagenBETests" */;
+			buildPhases = (
+				A01687648E58E525F1D68689 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2FD58BFD0BF159B1C750B60A /* PBXTargetDependency */,
+			);
+			name = VlagdagenBETests;
+			packageProductDependencies = (
+			);
+			productName = VlagdagenBETests;
+			productReference = 7D4AADDC9DC840E95B0B3BAA /* VlagdagenBETests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7D3ADBA9E2F51B40D982E0EF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					7DC6C45109B6D853A0854C85 = {
+						DevelopmentTeam = EU3UY476T6;
+						ProvisioningStyle = Automatic;
+					};
+					C6F39A11B7C23A03C3CB533F = {
+						DevelopmentTeam = EU3UY476T6;
+						ProvisioningStyle = Automatic;
+					};
+					FDB224E79E0F58C283D1FD6F = {
+						DevelopmentTeam = EU3UY476T6;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = F7686BAB027E3FEB38792881 /* Build configuration list for PBXProject "VlagdagenBE" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				fr,
+				nl,
+			);
+			mainGroup = 2CE87C5A5F74655F72E98819;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9E6A89567810E8954BE17404 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7DC6C45109B6D853A0854C85 /* VlagdagenBE */,
+				C6F39A11B7C23A03C3CB533F /* VlagdagenBEWidget */,
+				FDB224E79E0F58C283D1FD6F /* VlagdagenBETests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		347925D31081AF9629776D5E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28233166E111E70F292A4E6D /* Localizable.xcstrings in Resources */,
+				FC5A5AC8CE1F9E20E5A3D893 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF0E35ECED4D34C0D9F6081B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D8A45DE5680E284799AFCF60 /* Assets.xcassets in Resources */,
+				43732784A2674F4AE6EFE3E9 /* InfoPlist.xcstrings in Resources */,
+				597055DD4B244BF6F83B9469 /* Localizable.xcstrings in Resources */,
+				99A3FC50CADB76DDC68EB592 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		10E6C29F025605E1D681B377 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5ADD4486F955BEDF3560D4F /* AgendaView.swift in Sources */,
+				D051E62BA9ADC75F97E33D2A /* AppInfoFooter.swift in Sources */,
+				6A546CC8C73D53E3AF4D129B /* AppSettings.swift in Sources */,
+				E7E0599F75202AB7B9CB6540 /* CalendarExporter.swift in Sources */,
+				4A794B0719C4B17A5F79C4D1 /* DemoMode.swift in Sources */,
+				C95770704B02FC9530EA60E9 /* FlagDays.swift in Sources */,
+				D47BFFF2A98443B793A80475 /* GuideFAQView.swift in Sources */,
+				58E3BFEC43B0285DEFAF87C3 /* Lang.swift in Sources */,
+				247A6FF833F77D3B70D911E7 /* MoreAppsCard.swift in Sources */,
+				C50EAD4D68BC0E96E14D2B8E /* NotificationScheduler.swift in Sources */,
+				B12B38E5B1B87E5AC6B5810C /* ReviewPrompt.swift in Sources */,
+				88CE34A3E15D08F058832D0C /* RootView.swift in Sources */,
+				2A1F3C3381D50B35E7534298 /* SettingsView.swift in Sources */,
+				A41085425436E0FCC8746D2D /* Theme.swift in Sources */,
+				F50CF839FB50BF8E19D1791E /* TodayView.swift in Sources */,
+				078EC5B1F4A39AE3BABD1145 /* VlagdagenBEApp.swift in Sources */,
+				6B7A4CE8C8086BD8D4B92296 /* WeatherAdvice.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A01687648E58E525F1D68689 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E4EE110935B470558D7FC65 /* FlagCalendarBETests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FACE34751EC22B37AF619F25 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A4EAEFE0273972B9B66D4BA /* FlagDays.swift in Sources */,
+				B134DBA21560A70155E003C3 /* Lang.swift in Sources */,
+				5C17A8E66AED64BDDCE44D0F /* Theme.swift in Sources */,
+				97EA107C9F552E8C42E1D23C /* VlagdagenBEWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2FD58BFD0BF159B1C750B60A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7DC6C45109B6D853A0854C85 /* VlagdagenBE */;
+			targetProxy = FFF3A9B415A6DB6997F325E2 /* PBXContainerItemProxy */;
+		};
+		E7020B25EAE1C6441A6C6685 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C6F39A11B7C23A03C3CB533F /* VlagdagenBEWidget */;
+			targetProxy = 0A75CAD2557E959887524CC0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0375ECEC4BC4BCA6840E6B8E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.lrvdlinden.vlagdagen.be.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VlagdagenBE.app/VlagdagenBE";
+			};
+			name = Release;
+		};
+		0F12ADE9ADBAC7EAE70977BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = VlagdagenBE/Resources/VlagdagenBE.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = VlagdagenBE/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Vlagdagen BE";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.reference";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.lrvdlinden.vlagdagen.be;
+				PRODUCT_NAME = VlagdagenBE;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1963282654187093965463D5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 103;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = EU3UY476T6;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 2.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3819E506EFBBA85519BDB022 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = VlagdagenBE/Resources/VlagdagenBE.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = VlagdagenBE/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Vlagdagen BE";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.reference";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.lrvdlinden.vlagdagen.be;
+				PRODUCT_NAME = VlagdagenBE;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4E712666476B48E305EF3D5C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = VlagdagenBEWidget/VlagdagenBEWidget.entitlements;
+				INFOPLIST_FILE = VlagdagenBEWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Vlagdagen BE";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.lrvdlinden.vlagdagen.be.widget;
+				PRODUCT_NAME = VlagdagenBEWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D5357EEB4D59745ABB072AF3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 103;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = EU3UY476T6;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 2.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D8898EACD27A1CBA8D8431D6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = VlagdagenBEWidget/VlagdagenBEWidget.entitlements;
+				INFOPLIST_FILE = VlagdagenBEWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Vlagdagen BE";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.lrvdlinden.vlagdagen.be.widget;
+				PRODUCT_NAME = VlagdagenBEWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DA96ABABFDCF96C72B518AC3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.lrvdlinden.vlagdagen.be.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VlagdagenBE.app/VlagdagenBE";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		05B9C393EE332C5C02C1EE54 /* Build configuration list for PBXNativeTarget "VlagdagenBETests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DA96ABABFDCF96C72B518AC3 /* Debug */,
+				0375ECEC4BC4BCA6840E6B8E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9EEDA3E4E00B79A3855913EB /* Build configuration list for PBXNativeTarget "VlagdagenBE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F12ADE9ADBAC7EAE70977BD /* Debug */,
+				3819E506EFBBA85519BDB022 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DA2D24B0A9316A156BD8F352 /* Build configuration list for PBXNativeTarget "VlagdagenBEWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4E712666476B48E305EF3D5C /* Debug */,
+				D8898EACD27A1CBA8D8431D6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F7686BAB027E3FEB38792881 /* Build configuration list for PBXProject "VlagdagenBE" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D5357EEB4D59745ABB072AF3 /* Debug */,
+				1963282654187093965463D5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7D3ADBA9E2F51B40D982E0EF /* Project object */;
+}
