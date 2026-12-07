@@ -1,0 +1,10 @@
+VlagDagen BE 2.0 is a completely new app!
+
+• New design with an animated launch screen
+• A big Yes or No, plus which flags go out today
+• Morning notification at a time of your choice, also the evening before
+• Add all flag days to your calendar with one tap
+• Choose your community or region for the regional holidays
+• Countdown, flag advice and a guide
+• Widgets for the Home Screen and Lock Screen
+• Now in Dutch and French, and also on iPad

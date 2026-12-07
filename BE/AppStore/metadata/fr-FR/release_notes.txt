@@ -1,0 +1,10 @@
+VlagDagen BE 2.0 est une toute nouvelle application !
+
+• Nouveau design avec un écran d’ouverture animé
+• Un grand Oui. ou Non. et les drapeaux hissés aujourd’hui
+• Notification le matin à l’heure de votre choix, aussi la veille
+• Ajoutez tous les jours à votre agenda en un geste
+• Choisissez votre communauté ou région pour les fêtes régionales
+• Compte à rebours, conseil drapeau et guide
+• Widgets pour l’écran d’accueil et l’écran verrouillé
+• Désormais en français et en néerlandais, et aussi sur iPad

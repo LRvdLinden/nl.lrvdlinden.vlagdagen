@@ -1,0 +1,10 @@
+VlagDagen BE 2.0 is een volledig nieuwe app!
+
+• Nieuw ontwerp met een geanimeerd openingsscherm
+• Groot Ja. of Nee. en welke vlaggen vandaag uitgaan
+• Ochtendmelding op een tijd naar keuze, ook de avond ervoor
+• Zet alle vlagdagen met één tik in je agenda
+• Kies je gemeenschap of gewest voor de regionale feestdagen
+• Aftelklok, vlagadvies en een handleiding
+• Widgets voor het beginscherm en het toegangsscherm
+• Nu in het Nederlands en het Frans, en ook op iPad

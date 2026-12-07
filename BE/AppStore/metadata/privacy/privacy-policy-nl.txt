@@ -1,0 +1,2 @@
+Privacyverklaring VlagDagen BE
+VlagDagen BE verzamelt geen persoonsgegevens. De app heeft geen account, geen analytics en geen advertenties. Meldingen worden lokaal op je toestel ingepland. Als je de vlagdagen in je agenda zet, maakt de app op je toestel één eigen agenda aan; die gegevens verlaten je toestel niet via de app. Voor het vlagadvies vraagt de app het weer op bij Open-Meteo voor een vaste locatie in Brussel, zonder je locatie of andere gegevens mee te sturen. Vragen: https://vlagdagen.be

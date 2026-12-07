@@ -1,0 +1,36 @@
+WHAT THE APP DOES
+VlagDagen BE shows the official Belgian flag days (Royal Decree of 5 July 1974 on flags on public buildings, last amended 2015) and the holidays of the Belgian communities and regions. It tells the user whether the flag can go out today, which flags (Belgian, European or regional) and whether it flies at half-mast. The app is for people in Belgium and is available in Dutch and French (it follows the device language; English is used as a fallback).
+
+HOW TO TEST
+1. Launch the app. A short animated launch screen (about 1 second) is followed by a 3-step welcome screen.
+2. Step 2 asks for notification permission ("Turn on notifications"); you can also choose "Later".
+3. Step 3 lets you pick a community or region (Flanders, Wallonia, Brussels, German-speaking Community, all, or national only). Tap "Get started".
+4. Today tab: a large "Yes" or "No" for today, the next flag day with a live countdown, flag advice based on the current weather in Brussels, and the following flag days. Tap a flag day to open its detail sheet.
+5. Calendar tab: all flag days for this year and the next two years, with search. The banner at the top ("Add") adds all flag days to a separate calendar "Belgian Flag Days" on the device after asking for calendar access.
+6. Guide and FAQ tabs: static information about flying the Belgian flag.
+7. Settings tab: region choice, notification time, evening-before reminder, per-day notification toggles, "Send a test notification" (arrives after 5 seconds), calendar export, appearance (Automatic/Light/Dark), links (privacy policy, website, write a review, what's new, support the developer), "More apps by the developer" card and the app version.
+8. Widgets: add "Vlagdagen BE" from the widget gallery (small, medium and Lock Screen sizes).
+
+REGION / DATA NOTES
+Flag days are calculated in the app for any year; there is no server. On most days the answer is "No" because it is not a flag day; this is expected. A flag day example: 21 July (National Day) or 15 November (King's Feast). The weather advice uses the public Open-Meteo API for a fixed location in Brussels; no user location is used. If the weather cannot be loaded, a "Try again" message is shown.
+
+DATA SOURCES
+Flag days: Belgian Royal Decree of 5 July 1974 (public legislation), implemented in the app. Weather: Open-Meteo (free public API). The app is not affiliated with or endorsed by the Belgian government; this is stated in Settings.
+
+PERMISSIONS
+- Notifications: asked in the welcome screen or when the user turns on notifications in Settings. Used only for local notifications on flag days. The app works fully without them.
+- Calendar (full access): asked only when the user taps "Add" to export flag days. Used to create one separate calendar and its all-day events. Without access the app works normally and shows a message.
+
+ACCOUNT
+No login required.
+
+IN-APP PURCHASES / ADS
+The app contains no in-app purchases, subscriptions or ads. The "Support the developer" link opens the developer's website in Safari.
+
+OTHER
+- A review prompt (requestReview) may appear at most once a week, at the earliest 4 hours after first use, never during the launch or welcome screen.
+- The "More apps by the developer" card opens https://lrvdlinden.app in Safari.
+- The "Write a review" link opens the App Store review page of this app.
+
+WHAT'S NEW IN THIS VERSION (2.0.0)
+The app has been completely rebuilt: new design, notifications, calendar export, community/region choice, widgets, iPad support, and Dutch and French localization.

@@ -1,0 +1,2 @@
+Politique de confidentialité VlagDagen BE
+VlagDagen BE ne collecte aucune donnée personnelle. L’app n’a ni compte, ni outils d’analyse, ni publicité. Les notifications sont planifiées localement sur votre appareil. Si vous ajoutez les jours de pavoisement à votre agenda, l’app crée un agenda dédié sur votre appareil ; ces données ne quittent pas votre appareil via l’app. Pour le conseil drapeau, l’app récupère la météo auprès d’Open-Meteo pour un lieu fixe à Bruxelles, sans transmettre votre position ni d’autres données. Questions : https://vlagdagen.be

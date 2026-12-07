@@ -1,0 +1,22 @@
+(Nederlandse kopie voor Léon, niet uploaden.)
+
+WAT DE APP DOET
+VlagDagen BE toont de officiële Belgische vlagdagen (KB van 5 juli 1974, laatst gewijzigd in 2015) en de feestdagen van de gemeenschappen en gewesten. De app vertelt of de vlag vandaag uit mag, welke vlaggen en of hij halfstok hangt. In het Nederlands en het Frans (volgt de taal van het toestel; Engels als terugval).
+
+ZO TEST JE
+1. Start de app: kort geanimeerd openingsscherm, daarna een welkomstscherm van 3 stappen.
+2. Stap 2 vraagt toestemming voor meldingen (of "Later").
+3. Stap 3: gemeenschap of gewest kiezen, daarna "Aan de slag".
+4. Vandaag: groot Ja/Nee, volgende vlagdag met aftelklok, vlagadvies (weer in Brussel), volgende vlagdagen.
+5. Agenda: vlagdagen van dit jaar en de twee volgende, met zoeken; "Toevoegen" zet ze in een eigen agenda.
+6. Handleiding en FAQ.
+7. Instellingen: regio, meldingen, testmelding, agenda, weergave, links, Meer apps-kaart, versie.
+8. Widgets in de widgetgalerij.
+
+REGIO / DATA
+Alles wordt in de app berekend, zonder server. Op de meeste dagen is het antwoord "Nee"; dat is normaal. Weer via Open-Meteo, vaste locatie Brussel.
+
+TOESTEMMINGEN
+Meldingen (alleen lokaal) en agenda (alleen bij "Toevoegen"). De app werkt zonder beide.
+
+ACCOUNT: geen. AANKOPEN/ADVERTENTIES: geen.

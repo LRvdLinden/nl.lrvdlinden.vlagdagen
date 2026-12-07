@@ -1,0 +1,2 @@
+Privacy policy VlagDagen BE
+VlagDagen BE collects no personal data. The app has no account, no analytics and no ads. Notifications are scheduled locally on your device. If you add the flag days to your calendar, the app creates one separate calendar on your device; that data does not leave your device through the app. For the flag advice the app requests the weather from Open-Meteo for a fixed location in Brussels, without sending your location or any other data. Questions: https://vlagdagen.be
