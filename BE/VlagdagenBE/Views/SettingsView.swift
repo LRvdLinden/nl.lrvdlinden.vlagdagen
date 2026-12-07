@@ -62,6 +62,9 @@ struct SettingsView: View {
                     Link(destination: URL(string: "https://vlagdagen.be")!) {
                         Label(L("settings.support"), systemImage: "questionmark.circle")
                     }
+                    Link(destination: URL(string: "https://apps.apple.com/nl/app/id6740135147?action=write-review")!) {
+                        Label(L("settings.review"), systemImage: "star.bubble")
+                    }
                     Button { showWhatsNew = true } label: {
                         Label(L("settings.whatsNew"), systemImage: "sparkles")
                     }

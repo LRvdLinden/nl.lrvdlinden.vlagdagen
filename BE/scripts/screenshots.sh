@@ -36,7 +36,7 @@ for spec in "iphone:iPhone 16 Pro" "ipad:iPad Pro 13-inch"; do
   dir=${spec%%:*}; name=${spec#*:}
   udid=$(udid_for "$name")
   [ -z "$udid" ] && { echo "::error::Geen simulator voor $name"; exit 1; }
-  for lang in nl fr; do
+  for lang in nl; do   # afbeeldingen alleen in het Nederlands (keuze Léon)
     echo "== $name ($lang)"
     mkdir -p "$OUT/$dir/$lang"
     xcrun simctl shutdown "$udid" 2>/dev/null || true

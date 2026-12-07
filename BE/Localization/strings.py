@@ -150,6 +150,7 @@ S = {
     "appearance.dark": ("Dark", "Donker", "Sombre"),
     "settings.privacy": ("Privacy policy", "Privacyverklaring", "Politique de confidentialité"),
     "settings.support": ("Website and support", "Website en support", "Site web et assistance"),
+    "settings.review": ("Write a review", "Schrijf een beoordeling", "Écrire un avis"),
     "settings.whatsNew": ("What’s new", "Wat is nieuw", "Nouveautés"),
     "settings.donate": ("Support the developer", "Steun de ontwikkelaar", "Soutenir le développeur"),
     "settings.share": ("Share the app", "Deel de app", "Partager l’app"),

@@ -1,0 +1,25 @@
+name: Vlagdagen BE — App Store-screenshots
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  screenshots:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install xcodegen
+      - run: BE/scripts/screenshots.sh
+      - name: Push naar branch be-screenshots
+        run: |
+          echo "::notice::Screenshots: $(find BE/AppStore/raw -name '*.png' | wc -l | tr -d ' ')"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B be-screenshots
+          git add -f BE/AppStore/raw
+          git commit -m "BE: ruwe App Store-screenshots (nl, fr)"
+          git push -f origin be-screenshots
