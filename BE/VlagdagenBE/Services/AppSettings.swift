@@ -34,8 +34,9 @@ final class AppSettings: ObservableObject {
         notifyHour = defaults.integer(forKey: "notify.hour")
         notifyMinute = defaults.integer(forKey: "notify.minute")
         eveningBefore = defaults.bool(forKey: "notify.eveningBefore")
-        region = Region(rawValue: defaults.string(forKey: "ui.region") ?? "") ?? .all
-        UserDefaults(suiteName: AppSettings.appGroup)?.set(region.rawValue, forKey: "ui.region")
+        let storedRegion = Region(rawValue: defaults.string(forKey: "ui.region") ?? "") ?? .all
+        region = storedRegion
+        UserDefaults(suiteName: AppSettings.appGroup)?.set(storedRegion.rawValue, forKey: "ui.region")
         onboardingDone = defaults.bool(forKey: "onboarding.done")
         mutedKinds = Set(defaults.stringArray(forKey: "notify.muted") ?? [])
     }
